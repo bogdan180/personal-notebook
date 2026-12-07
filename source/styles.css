@@ -236,3 +236,6 @@ select {
     color: #6b7280;
     text-align: center;
 }
+header a { color: inherit; text-decoration: none; }
+.form-field { display: grid; gap: 6px; }
+.note-actions a { border-radius: 6px; padding: 8px 12px; text-decoration: none; }
